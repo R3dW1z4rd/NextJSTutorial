@@ -1,0 +1,73 @@
+To link a VS Code project to a GitHub repository using the terminal, use the following core commands: git init, git add ., git commit -m "message", git remote add origin <URL>, and git push -u origin main. [1, 2, 3] 
+------------------------------
+## 🚀 Quick Setup Guide (Terminal)
+If you have a local project folder and want to push it to a new GitHub repository:
+
+   1. Open Terminal in VS Code: Press Ctrl + ` (backtick) or go to Terminal > New Terminal.
+   2. Initialize Git:
+   
+   git init
+   
+   This creates a hidden .git folder to track your changes.
+   3. Stage and Commit:
+   
+   git add .
+   git commit -m "Initial commit"
+   
+   git add . prepares all files; git commit saves them locally.
+   4. Connect to GitHub:
+   * Create a repository on [GitHub.com](https://github.com/).
+      * Copy the URL (e.g., https://github.com).
+      * In the terminal, run:
+      
+      git remote add origin <PASTE_URL_HERE>
+      ```
+      
+      5. Push to GitHub:
+   
+   git push -u origin main
+   
+   (Note: Use master instead of main if your default branch name is different.) [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] 
+
+------------------------------
+## 🛠 Essential Terminal Commands
+
+| Task [11, 12, 13, 14, 15] | Command | Purpose |
+|---|---|---|
+| Clone | git clone <url> | Downloads an existing repo to your computer. |
+| Status | git status | Shows which files are changed or staged. |
+| Pull | git pull | Downloads latest changes from GitHub to your PC. |
+| Branch | git checkout -b <name> | Creates and switches to a new feature branch. |
+
+------------------------------
+## 🖱 The "No-Code" Way (VS Code UI)
+If you prefer buttons over typing, VS Code has built-in [Source Control features](https://code.visualstudio.com/docs/sourcecontrol/overview): [11, 16] 
+
+* Initialize: Click the Source Control icon (looks like a branch) on the left sidebar and hit Initialize Repository.
+* Publish: If your folder isn't on GitHub yet, look for the Publish to GitHub button in that same menu. It handles the remote setup and pushing for you automatically.
+* Clone: Open the Command Palette (Ctrl+Shift+P), type "Git: Clone," and paste your repository link. [10, 11, 12, 17, 18, 19, 20, 21] 
+
+------------------------------
+Would you like help setting up your global Git username or fixing a permission/authentication error?
+
+[1] [https://www.youtube.com](https://www.youtube.com/watch?v=jVO26l-KGN8)
+[2] [https://www.youtube.com](https://www.youtube.com/watch?v=HX2CRPUVjMU)
+[3] [https://www.youtube.com](https://www.youtube.com/watch?v=4dkNn93DIx4&t=48)
+[4] [https://stackoverflow.com](https://stackoverflow.com/questions/46877667/how-to-add-a-new-project-to-github-using-vs-code)
+[5] [https://code.visualstudio.com](https://code.visualstudio.com/docs/terminal/basics)
+[6] [https://code.visualstudio.com](https://code.visualstudio.com/docs/terminal/getting-started)
+[7] [https://alinawrites.medium.com](https://alinawrites.medium.com/the-basics-of-using-git-in-vscode-1cc603506a5e)
+[8] [https://docs.github.com](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
+[9] [https://www.straygoat.co.uk](https://www.straygoat.co.uk/blog/set-up-git-and-github-to-work-with-visual-studio-code)
+[10] [https://www.techielass.com](https://www.techielass.com/how-to-push-code-from-vs-code-to-github/)
+[11] [https://code.visualstudio.com](https://code.visualstudio.com/docs/sourcecontrol/quickstart)
+[12] [https://www.reddit.com](https://www.reddit.com/r/webdev/comments/1ciyc6j/using_github_and_vs_code/)
+[13] [https://dev.to](https://dev.to/jennieji/git-productive-helpful-commands-and-vscode-tips-to-get-things-done-fast-5ap6)
+[14] [https://docs.github.com](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
+[15] [https://southernmethodistuniversity.github.io](https://southernmethodistuniversity.github.io/git/introgitandgithub.html)
+[16] [https://medium.com](https://medium.com/coding-nexus/master-git-in-vs-code-essential-guide-for-quantitative-traders-68ef3be79465)
+[17] [https://code.visualstudio.com](https://code.visualstudio.com/docs/getstarted/getting-started)
+[18] [https://code.visualstudio.com](https://code.visualstudio.com/docs/sourcecontrol/repos-remotes)
+[19] [https://docs.github.com](https://docs.github.com/codespaces/getting-started/quickstart)
+[20] [https://github.com](https://github.com/sailesh307/GitHubTutorial)
+[21] [https://learn.microsoft.com](https://learn.microsoft.com/en-us/azure/developer/javascript/how-to/with-visual-studio-code/clone-github-repository)
